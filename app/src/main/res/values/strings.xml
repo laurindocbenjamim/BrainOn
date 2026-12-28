@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">BrainOn</string>
+    <string name="welcome_tagline">Memorize fast. Think sharp.</string>
+    <string name="welcome_eyebrow">MEMORY ARENA</string>
+    <string name="choose_challenge">Choose Your Challenge</string>
+    <string name="pace_label">Memorize Pace</string>
+    <string name="pace_fast">Fast</string>
+    <string name="pace_balanced">Balanced</string>
+    <string name="pace_relaxed">Relaxed</string>
+    <string name="start_game">Start game</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="rules_title">How BrainOn Works</string>
+    <string name="rules_step_1">You get 25 sequential rounds with 6 to 9 characters each.</string>
+    <string name="rules_step_2">Memorize the sequence before the timer ring finishes (or tap Ready early).</string>
+    <string name="rules_step_3">Pick the exact match from 7 near-identical options.</string>
+    <string name="rules_step_4">Zero mid-game spoilers — enter your name after Round 25 to reveal your full score, streak, XP, and rank.</string>
+    <string name="got_it">Got it</string>
+
+    <string name="game_numbers_title">Number Recall</string>
+    <string name="game_numbers_subtitle">Memorize pure 6 to 9 digit numbers</string>
+    <string name="game_numbers_meta">25 rounds · 7 choices · Digits 0–9</string>
+
+    <string name="game_cipher_title">Cipher Mix</string>
+    <string name="game_cipher_subtitle">Memorize 6 to 9 letters &amp; digits</string>
+    <string name="game_cipher_meta">25 rounds · 7 choices · A–Z + 0–9</string>
+
+    <string name="round_counter_format">Round %1$02d / %2$d</string>
+    <string name="phase_memorize">MEMORIZE</string>
+    <string name="phase_identify">IDENTIFY</string>
+    <string name="im_ready">I\'m Ready</string>
+    <string name="identify_prompt">Select the exact match</string>
+    <string name="answer_locked">Locked In</string>
+    <string name="no_spoilers_badge">Results Hidden Until Finish</string>
+    <string name="length_digits_format">%1$d digits</string>
+    <string name="length_chars_format">%1$d chars</string>
+
+    <string name="exit_dialog_title">Quit Current Session?</string>
+    <string name="exit_dialog_body">Your progress across the 25 rounds will be lost if you return to the menu now.</string>
+    <string name="exit_confirm">Quit</string>
+    <string name="exit_cancel">Keep Playing</string>
+
+    <string name="gate_title">Session Complete</string>
+    <string name="gate_subtitle">All 25 answers are sealed. Enter your name to unlock your score, streaks, XP, and rank.</string>
+    <string name="gate_name_label">Your Name</string>
+    <string name="gate_name_placeholder">Enter player name</string>
+    <string name="gate_name_error">Please enter your name to reveal results</string>
+    <string name="gate_reveal_button">Reveal My Results</string>
+    <string name="gate_locked_score">Score</string>
+    <string name="gate_locked_rank">Rank</string>
+    <string name="gate_locked_xp">XP Earned</string>
+    <string name="gate_total_time">Run Time</string>
+
+    <string name="results_greeting_format">Well played, %1$s</string>
+    <string name="results_accuracy_format">%1$d%% Accuracy</string>
+    <string name="results_xp_label">XP Earned</string>
+    <string name="results_streak_label">Best Streak</string>
+    <string name="results_speed_label">Avg Speed</string>
+    <string name="results_length_breakdown">Accuracy by Length</string>
+    <string name="results_review_title">Round Breakdown</string>
+    <string name="filter_all">All</string>
+    <string name="filter_correct">Correct</string>
+    <string name="filter_missed">Missed</string>
+    <string name="target_label">Target</string>
+    <string name="picked_label">Your pick</string>
+    <string name="play_again">Play Again</string>
+    <string name="switch_game">Switch Game</string>
+    <string name="share_score">Share Score</string>
+    <string name="share_message_format">I scored %1$d/25 (%2$d%%) on %3$s in BrainOn and earned the %4$s rank (+%5$d XP)!</string>
+
+    <string name="rank_grandmaster">Grandmaster</string>
+    <string name="rank_ace">Cipher Ace</string>
+    <string name="rank_sharp">Sharp Mind</string>
+    <string name="rank_rising">Rising Recall</string>
+    <string name="rank_warmup">Warm-Up</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close game</string>
+    <string name="cd_app_emblem">BrainOn emblem</string>
+    <string name="cd_hero_art">Abstract hexagonal neural background</string>
+    <string name="cd_selected_indicator">Selected</string>
+    <string name="cd_correct_answer">Correct</string>
+    <string name="cd_missed_answer">Missed</string>
+
+    <!-- Welcome sections -->
+    <string name="section_classic_recall">Classic Recall · 25 Rounds</string>
+    <string name="section_logic_memory">Logic &amp; Memory · 10 Rounds · 3 Levels</string>
+
+    <!-- New Mini-Game Titles & Meta -->
+    <string name="game_sequence_title">Number Sequence</string>
+    <string name="game_sequence_subtitle">Find the missing 10th value in the pattern</string>
+    <string name="game_sequence_meta">10 rounds · 3 levels · Memory mode L2+</string>
+
+    <string name="game_grid_title">Grid Recall</string>
+    <string name="game_grid_subtitle">Memorize highlighted tiles in a 4×4 grid</string>
+    <string name="game_grid_meta">10 rounds · 3–8 cells · 3s flash</string>
+
+    <string name="game_reverse_title">Reverse Digits</string>
+    <string name="game_reverse_subtitle">Watch digits flash, type them backwards</string>
+    <string name="game_reverse_meta">10 rounds · 1s per digit · +1 per level</string>
+
+    <string name="game_odd_title">Odd One Out</string>
+    <string name="game_odd_subtitle">Spot the number breaking the shared rule</string>
+    <string name="game_odd_meta">10 rounds · 5 numbers · Even, ×3, Square</string>
+
+    <string name="game_symbol_title">Symbol Math</string>
+    <string name="game_symbol_subtitle">Solve visual equations for the final symbol</string>
+    <string name="game_symbol_meta">10 rounds · 2–3 equations · Whole numbers</string>
+
+    <!-- Shared Mini-Game HUD & Feedback -->
+    <string name="level_badge_format">Lv %1$d</string>
+    <string name="score_pts_format">%1$d pts</string>
+    <string name="streak_to_level_format">%1$d/3 streak</string>
+    <string name="max_level_label">MAX LV</string>
+    <string name="feedback_correct_title">Correct! +10 pts</string>
+    <string name="feedback_wrong_title">Not quite</string>
+    <string name="feedback_level_up_format">Level Up! Now Level %1$d</string>
+    <string name="next_round">Next Round</string>
+    <string name="view_summary">View Summary</string>
+    <string name="mini_exit_body">Your current score and level progress across these 10 rounds will be lost if you quit now.</string>
+
+    <!-- Number Sequence -->
+    <string name="seq_prompt_visible">Find the rule and pick the 10th number</string>
+    <string name="seq_prompt_memorize">Memorize the 9 numbers before they hide</string>
+    <string name="seq_prompt_hidden">Numbers hidden — pick the 10th value</string>
+    <string name="seq_memory_mode_tag">Memory Mode</string>
+    <string name="seq_hide_now">Hide &amp; Answer</string>
+
+    <!-- Grid Recall -->
+    <string name="grid_prompt_memorize">Memorize the %1$d highlighted cells</string>
+    <string name="grid_prompt_recall">Tap the %1$d cells that were highlighted</string>
+    <string name="grid_selected_format">Selected %1$d / %2$d</string>
+    <string name="grid_check_answer">Check Answer</string>
+    <string name="grid_clear">Clear</string>
+    <string name="grid_legend_hit">Matched</string>
+    <string name="grid_legend_missed">Missed</string>
+    <string name="grid_legend_wrong">Wrong</string>
+
+    <!-- Reverse Digits -->
+    <string name="reverse_prompt_watch">Watch each digit carefully</string>
+    <string name="reverse_digit_index_format">Digit %1$d of %2$d</string>
+    <string name="reverse_prompt_input">Type the %1$d digits in REVERSE order</string>
+    <string name="reverse_submit">Submit</string>
+    <string name="cd_backspace">Backspace</string>
+
+    <!-- Odd One Out -->
+    <string name="odd_prompt">Which number does NOT belong?</string>
+    <string name="odd_subtitle">Four numbers follow one clear rule</string>
+
+    <!-- Symbol Math -->
+    <string name="symbol_prompt_format">What is the value of %1$s ?</string>
+
+    <!-- Mini-Game Summary -->
+    <string name="mini_summary_eyebrow">SESSION SUMMARY</string>
+    <string name="mini_summary_points_format">%1$d / %2$d pts</string>
+    <string name="mini_summary_correct_label">Correct</string>
+    <string name="mini_summary_level_label">Top Level</string>
+    <string name="mini_summary_streak_label">Best Streak</string>
+    <string name="mini_share_format">I scored %1$d/%2$d pts (%3$d/%4$d correct, Level %5$d) on %6$s in BrainOn!</string>
+    <string name="rules_mini_note">Games 3–8 feature 10 rounds, 3 levels (+1 level after 3 in a row), rule explanations, and +10 pts per right answer (plus speed bonus in Flash Math).</string>
+
+    <!-- Game 8: Flash Math -->
+    <string name="game_flash_title">Flash Math</string>
+    <string name="game_flash_subtitle">Track flashed numbers &amp; compute fast</string>
+    <string name="game_flash_meta">10 rounds · 4 ops · Speed bonus</string>
+    <string name="flash_get_ready">Operation for this round</string>
+    <string name="flash_op_sum">Sum</string>
+    <string name="flash_op_sum_hint">Add all numbers together</string>
+    <string name="flash_op_mul">Multiplication</string>
+    <string name="flash_op_mul_hint">Multiply all numbers together</string>
+    <string name="flash_op_div">Division</string>
+    <string name="flash_op_div_hint">Divide left to right</string>
+    <string name="flash_op_pow">Power</string>
+    <string name="flash_op_pow_hint">First is Base, second is Exponent</string>
+    <string name="flash_label_base">BASE</string>
+    <string name="flash_label_exponent">EXPONENT</string>
+    <string name="flash_answer_prompt">Pick the result</string>
+    <string name="flash_time_left_format">%.1fs left</string>
+    <string name="flash_timeout_title">Time\'s up!</string>
+    <string name="flash_bonus_feedback_format">Correct! +%1$d pts (+%2$d speed bonus)</string>
+    <string name="flash_number_step_format">Number %1$d of %2$d</string>
+</resources>

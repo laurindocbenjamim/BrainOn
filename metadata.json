@@ -1,0 +1,6 @@
+{
+  "name": "BrainOn",
+  "description": "BrainOn is an 8-game memory and logic arena featuring Number Recall, Cipher Mix, Number Sequence, Grid Recall, Reverse Digits, Odd One Out, Symbol Math, and Flash Math.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
